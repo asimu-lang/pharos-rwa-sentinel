@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pharos RWA Sentinel Dashboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <nav class="top-nav">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 96 96" focusable="false">
+              <defs>
+                <linearGradient id="pharosSymbolGradient" x1="14" y1="6" x2="85" y2="91" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#173CFF" />
+                  <stop offset="0.54" stop-color="#071AE8" />
+                  <stop offset="1" stop-color="#020B8F" />
+                </linearGradient>
+              </defs>
+              <rect width="96" height="96" rx="22" fill="url(#pharosSymbolGradient)" />
+              <path class="symbol-face" d="M31 24L57 16L66 23L40 31L31 24Z" />
+              <path class="symbol-face" d="M30 40L55 32L64 39L39 47L30 40Z" />
+              <path class="symbol-face" d="M24 62L64 49L72 57L34 76L24 62Z" />
+              <path class="symbol-shadow" d="M31 24L40 31V47L30 40L31 24Z" />
+            </svg>
+          </div>
+          <div>
+            <span class="brand-name">PHAROS</span>
+            <span class="brand-subtitle">RWA Sentinel</span>
+          </div>
+        </div>
+        <div class="nav-actions">
+          <span class="network-pill">Read-only demo</span>
+        </div>
+      </nav>
+
+      <main>
+        <section class="hero-section">
+          <div class="hero-copy">
+            <span class="badge">RWA Sentinel</span>
+            <h1>Pharos RWA Sentinel</h1>
+            <p class="subtitle">Read-only RWA monitoring for Centrifuge pools on Pharos.</p>
+            <p class="demo-note">This dashboard is a read-only visual demo. No wallet connection is required.</p>
+            <div class="feature-row" aria-label="Feature highlights">
+              <div class="feature-chip">
+                <span class="icon">RO</span>
+                Read-only / No private keys
+              </div>
+              <div class="feature-chip">
+                <span class="icon">OK</span>
+                Transparent / Always verifiable
+              </div>
+              <div class="feature-chip">
+                <span class="icon">PH</span>
+                Built on Pharos / Secure. Decentralized.
+              </div>
+            </div>
+          </div>
+
+          <div class="coastal-art" aria-hidden="true">
+            <div class="sun-glow"></div>
+            <div class="lighthouse">
+              <div class="beam beam-left"></div>
+              <div class="beam beam-right"></div>
+              <div class="light-room"></div>
+              <div class="tower"></div>
+              <div class="base"></div>
+            </div>
+            <div class="waves wave-one"></div>
+            <div class="waves wave-two"></div>
+          </div>
+        </section>
+
+        <section class="metrics-grid" aria-label="RWA metrics">
+          <article class="metric-card">
+            <span>Total Pools</span>
+            <strong>19</strong>
+          </article>
+          <article class="metric-card">
+            <span>Treasury</span>
+            <strong>3</strong>
+          </article>
+          <article class="metric-card">
+            <span>Credit</span>
+            <strong>4</strong>
+          </article>
+          <article class="metric-card">
+            <span>Equity</span>
+            <strong>2</strong>
+          </article>
+          <article class="metric-card">
+            <span>Unknown / Test</span>
+            <strong>10</strong>
+          </article>
+          <article class="metric-card high-priority">
+            <span>High Priority</span>
+            <strong>7</strong>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="panel overview-panel">
+            <div class="section-heading">
+              <span class="section-icon">O</span>
+              <h2>Strategic Overview</h2>
+            </div>
+            <p>
+              This dashboard monitors Centrifuge pools across multiple asset classes and highlights
+              high-priority assets that may be relevant for Pharos-based RWA workflows.
+            </p>
+            <div class="callout">
+              <span>Insight</span>
+              <p>The agent found 19 public Centrifuge pools, including 7 high-priority treasury or credit RWA opportunities.</p>
+            </div>
+            <div class="next-step">
+              <span>Next Step</span>
+              <p>Prioritize Treasury and Credit pools for monitoring while manually reviewing Unknown / Test assets.</p>
+            </div>
+          </article>
+
+          <article class="panel safety-panel">
+            <div class="section-heading">
+              <span class="section-icon">OK</span>
+              <h2>Safety / Trust</h2>
+            </div>
+            <div class="trust-list">
+              <div>
+                <strong>Read-only</strong>
+                <span>Public data monitoring only</span>
+              </div>
+              <div>
+                <strong>No private keys</strong>
+                <span>No secrets or signing flow</span>
+              </div>
+              <div>
+                <strong>No wallet connection required</strong>
+                <span>Designed for visual review without wallet access</span>
+              </div>
+              <div>
+                <strong>No transaction execution</strong>
+                <span>Discovery before integration</span>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="panel assets-panel">
+          <div class="section-heading">
+            <span class="section-icon">~</span>
+            <h2>Monitored Assets</h2>
+          </div>
+          <div class="asset-table" role="table" aria-label="Monitored RWA assets">
+            <div class="asset-row asset-header" role="row">
+              <span>Asset</span>
+              <span>Category</span>
+              <span>Priority</span>
+            </div>
+            <div class="asset-row" role="row">
+              <span>Janus Henderson Anemoy Treasury Fund</span>
+              <span><mark class="tag treasury">Treasury</mark></span>
+              <span><mark class="priority high">High Priority</mark></span>
+            </div>
+            <div class="asset-row" role="row">
+              <span>Janus Henderson Anemoy AAA CLO Fund</span>
+              <span><mark class="tag credit">Credit</mark></span>
+              <span><mark class="priority medium">Medium Priority</mark></span>
+            </div>
+            <div class="asset-row" role="row">
+              <span>Anemoy Tokenized Apollo Diversified Credit Fund</span>
+              <span><mark class="tag credit">Credit</mark></span>
+              <span><mark class="priority high">High Priority</mark></span>
+            </div>
+            <div class="asset-row" role="row">
+              <span>Janus Henderson Anemoy S&amp;P500 Fund</span>
+              <span><mark class="tag equity">Equity</mark></span>
+              <span><mark class="priority low">Low Priority</mark></span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div class="creator-badge">
+        <img src="./assets/bpcastro-avatar.jpg" alt="bpcastro avatar" />
+        <span>created by bpcastro</span>
+      </div>
+    </div>
+  </body>
+</html>

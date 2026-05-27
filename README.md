@@ -130,7 +130,79 @@ Available npm scripts:
 npm run dev
 npm run build
 npm start
+npm run dashboard
 ```
+
+## Visual Demo
+
+This project also includes a simple read-only dashboard for hackathon and campaign screenshots. The dashboard is a visual demo only and does not require a wallet connection. It does not run the core skill, connect to wallets, sign transactions, or execute blockchain actions.
+
+Run the core skill in development mode:
+
+```bash
+npm run dev
+```
+
+Build and run the compiled core skill:
+
+```bash
+npm run build
+npm start
+```
+
+Run the dashboard locally:
+
+```bash
+npm run dashboard
+```
+
+Then open:
+
+```text
+http://localhost:4173
+```
+
+The dashboard source is located in the `dashboard` folder and uses static sample data mirrored from the current report output. Image assets are stored in `dashboard/assets`.
+
+Important safety details:
+
+- The dashboard is a visual read-only demo.
+- No wallet connection is required.
+- No wallet connection logic is included.
+- No private keys are used.
+- No transactions are executed.
+- The existing TypeScript skill remains separate and read-only.
+
+## Live Dashboard Deployment
+
+The visual dashboard is located in the `dashboard/` folder. It is a static read-only demo with its own minimal `package.json` for Vercel builds.
+
+The dashboard is a read-only visual demo. It does not require wallet connection, does not access private keys, and does not execute transactions.
+
+Use these Vercel project settings:
+
+```text
+Root Directory: dashboard
+Install Command: npm install
+Build Command: npm run build
+Output Directory: dist
+```
+
+Local deployment check:
+
+```bash
+cd dashboard
+npm run build
+npm run dev
+```
+
+Then open:
+
+```text
+http://localhost:4173
+```
+
+The static build copies `index.html`, `styles.css`, and `assets/` into `dashboard/dist`. The Pharos branding is rendered in the dashboard header, and the creator avatar badge loads from `dashboard/assets/bpcastro-avatar.jpg`.
 
 ## Example Prompts
 
@@ -248,5 +320,9 @@ tsconfig.json                 TypeScript configuration
 src/centrifugeClient.ts       Public Centrifuge GraphQL client
 src/rwaSentinelTools.ts       LangChain tool definitions and report logic
 src/index.ts                  Tool exports and local demo runner
+dashboard/                    Read-only visual dashboard demo for Vercel
+dashboard/package.json        Dashboard-only dev and build scripts
+dashboard/build.mjs           Static dashboard build script
+dashboard/assets/             Dashboard image assets
 examples/                     Example prompts and expected summaries
 ```

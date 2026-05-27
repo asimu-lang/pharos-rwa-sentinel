@@ -1,0 +1,12 @@
+{
+  "name": "pharos-rwa-sentinel-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only visual dashboard demo for Pharos RWA Sentinel.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "start": "node server.mjs"
+  }
+}

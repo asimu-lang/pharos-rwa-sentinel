@@ -6,7 +6,6 @@
   "description": "Read-only visual dashboard demo for Pharos RWA Sentinel.",
   "scripts": {
     "dev": "node server.mjs",
-    "build": "node build.mjs",
-    "start": "node server.mjs"
+    "build": "node build.mjs"
   }
 }

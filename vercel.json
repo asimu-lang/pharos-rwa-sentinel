@@ -1,0 +1,6 @@
+{
+  "installCommand": "npm install && npm --prefix dashboard install",
+  "buildCommand": "npm --prefix dashboard run build",
+  "outputDirectory": "dashboard/dist",
+  "cleanUrls": true
+}

@@ -182,10 +182,19 @@ The dashboard is a read-only visual demo. It does not require wallet connection,
 Use these Vercel project settings:
 
 ```text
+Project Name: pharos-rwa-sentinel
 Root Directory: dashboard
 Install Command: npm install
 Build Command: npm run build
 Output Directory: dist
+```
+
+If you keep the Vercel Root Directory as the repository root instead, the root `vercel.json` will build the dashboard from `dashboard/` and publish `dashboard/dist`.
+
+The default public Vercel URL should use the project name if it is available:
+
+```text
+https://pharos-rwa-sentinel.vercel.app
 ```
 
 Local deployment check:
